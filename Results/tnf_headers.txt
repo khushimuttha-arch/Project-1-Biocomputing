@@ -1,0 +1,5 @@
+tnf_drosophila.fasta:>NT_033778.4:10078366-10084210 Drosophila melanogaster chromosome 2R
+tnf_homo.fasta:>NC_000006.12:31575565-31578336 Homo sapiens chromosome 6, GRCh38.p14 Primary Assembly
+tnf_mus.fasta:>NC_000083.7:c35420983-35418343 Mus musculus strain C57BL/6J chromosome 17, GRCm39
+tnf_pan.fasta:>NC_072403.2:37372673-37375469 Pan troglodytes isolate AG18354 chromosome 5, NHGRI_mPanTro3-v2.0_pri, whole genome shotgun sequence
+tnf_rattus.fasta:>NC_086038.1:3626685-3629303 Rattus norvegicus strain BN/NHsdMcwi chromosome 20, GRCr8, whole genome shotgun sequence

@@ -1,0 +1,9 @@
+>NM_000594.4:178-208 Homo sapiens tumor necrosis factor (TNF), mRNA
+
+ATG | AGC | ACT | GAA | AGC | ATG | ATC | CGG | GAC | GTG 
+
+Translated sequence-
+
+M | S | T | E | S | M | I | R | D | V
+
+MSTESMIRDV 

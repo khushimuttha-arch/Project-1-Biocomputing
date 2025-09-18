@@ -1,0 +1,10 @@
+Filename:tnf_drosophila.fasta
+GC%= 41.9162
+Filename:tnf_homo.fasta
+GC%= 52.8139
+Filename:tnf_mus.fasta
+GC%= 52.1772
+Filename:tnf_pan.fasta
+GC%= 52.7708
+Filename:tnf_rattus.fasta
+GC%= 54.5246
